@@ -1,0 +1,90 @@
+body {
+    font-family: 'Georgia', serif;
+    background-color: #fce4ec; 
+    color: #4A4A4A;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.gift-container {
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(255, 20, 147, 0.2); 
+}
+
+h1 {
+    color: #FF1493;
+    font-size: 2.2em;
+}
+
+.subtitle {
+    color: #888;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+/* --- Memory Box Visual Styling --- */
+.memory-box-visual { /* Renamed from flower-box */
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto 30px;
+}
+
+#gift-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.5s ease-in-out;
+}
+
+.heart {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 4em;
+    cursor: pointer;
+    opacity: 0.9;
+    transition: transform 0.2s, opacity 0.5s;
+}
+
+.heart:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+.unlocked {
+    opacity: 0;
+    pointer-events: none;
+}
+/* ------------------------ */
+
+.message-area {
+    padding-top: 15px;
+    border-top: 1px dashed #ff80a0;
+}
+
+#reveal-title {
+    color: #FF1493;
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    opacity: 0;
+    transition: opacity 1s;
+}
+
+.closing-message {
+    text-align: center;
+    font-style: italic;
+    margin-top: 30px;
+    font-size: 1.1em;
+    color: #FF1493;
+}
